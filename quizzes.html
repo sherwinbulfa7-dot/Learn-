@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quiz Center</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body onload="loadQuiz();startTimer();">
+
+<header>
+<nav class="navbar">
+<div class="logo">📚 EduHub</div>
+
+<button class="menu-btn" id="menuBtn">☰</button>
+
+<ul class="nav-links" id="navLinks">
+<li><a href="index.html">Dashboard</a></li>
+<li><a href="subjects.html">Subjects</a></li>
+<li><a href="lessons.html">Lessons</a></li>
+<li><a href="quizzes.html">Quizzes</a></li>
+<li><a href="about.html">About</a></li>
+</ul>
+</nav>
+</header>
+
+<main class="container">
+
+<div class="quiz-container">
+
+<div class="quiz-info">
+<h3>Quiz Challenge</h3>
+<h3 id="timer">10:00</h3>
+</div>
+
+<h2 id="question"></h2>
+
+<div id="answers"></div>
+
+</div>
+
+</main>
+
+<footer>
+<p>&copy; 2026 Educational Learning Hub</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

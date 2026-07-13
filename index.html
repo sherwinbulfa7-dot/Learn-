@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EduHub Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="app-layout">
+
+<!-- SIDEBAR -->
+<aside class="sidebar">
+
+<h2>📚 EduHub</h2>
+
+<ul>
+<li><a class="active" href="index.html">Dashboard</a></li>
+<li><a href="subjects.html">Subjects</a></li>
+<li><a href="lessons.html">Lessons</a></li>
+<li><a href="quizzes.html">Quizzes</a></li>
+<li><a href="about.html">About</a></li>
+</ul>
+
+</aside>
+
+<!-- MAIN -->
+<div class="main-content">
+
+<!-- TOPBAR -->
+<div class="topbar">
+
+<h1>Dashboard</h1>
+
+<div class="top-actions">
+
+<button class="btn btn-primary" onclick="toggleDarkMode()">
+🌙 Theme
+</button>
+
+</div>
+
+</div>
+
+<!-- HERO -->
+<section class="hero-banner">
+
+<h1>Welcome Back Student 👋</h1>
+<p>
+Continue your learning journey in HTML, CSS, JavaScript,
+and build real-world skills step by step.
+</p>
+
+</section>
+
+<!-- ANALYTICS -->
+<section class="analytics-grid">
+
+<div class="analytics-card">
+<h2 id="completedLessons">12</h2>
+<small>Lessons Completed</small>
+</div>
+
+<div class="analytics-card">
+<h2 id="averageScore">92%</h2>
+<small>Average Score</small>
+</div>
+
+<div class="analytics-card">
+<h2 id="streak">7</h2>
+<small>Study Streak (Days)</small>
+</div>
+
+<div class="analytics-card">
+<h2>8</h2>
+<small>Active Courses</small>
+</div>
+
+</section>
+
+<!-- COURSES -->
+<h2 class="mt-3">Recommended Courses</h2>
+
+<section class="course-recommendation">
+
+<div class="course-card">
+<h3>HTML Fundamentals</h3>
+<p class="course-meta">Beginner • 12 Lessons</p>
+<button class="btn btn-primary">Continue</button>
+</div>
+
+<div class="course-card">
+<h3>CSS Mastery</h3>
+<p class="course-meta">Intermediate • 10 Lessons</p>
+<button class="btn btn-primary">Continue</button>
+</div>
+
+<div class="course-card">
+<h3>JavaScript Basics</h3>
+<p class="course-meta">Beginner • 15 Lessons</p>
+<button class="btn btn-primary">Continue</button>
+</div>
+
+</section>
+
+<!-- ACTIVITY -->
+<h2 class="mt-3">Recent Activity</h2>
+
+<section class="activity-feed">
+
+<div class="activity-item">
+Completed HTML Lesson 1
+<small>2 hours ago</small>
+</div>
+
+<div class="activity-item">
+Scored 90% in Quiz
+<small>Yesterday</small>
+</div>
+
+</section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
